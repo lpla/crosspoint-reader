@@ -1,0 +1,32 @@
+QA start page=40 text=120 line=12 free=251352
+QA write lines=20 links=0 bytes=3526 hash=7a408cc0 first=1950 calls=2 ok=1
+QA short limit=0 accepted=0
+QA short limit=550 accepted=0
+QA short limit=3525 accepted=0
+QA fragmented_write max=1012 first=2 same=1
+QA read lines=20 links=0 target=0 frag=0 free=250924 max=114676 request=2048 calls=2 ok=1 held=6076 lost=0 intact=1
+QA read lines=20 links=0 target=512 frag=1 free=42068 max=1012 request=2 calls=623 ok=1 held=6116 lost=0 intact=1
+QA repeated=60 failures=0 lost=-5240 intact=1
+QA write lines=23 links=1 bytes=8470 hash=127d540c first=1950 calls=5 ok=1
+QA short limit=0 accepted=0
+QA short limit=550 accepted=0
+QA short limit=8469 accepted=0
+QA fragmented_write max=1012 first=2 same=1
+QA read lines=23 links=1 target=0 frag=0 free=256164 max=114676 request=2048 calls=5 ok=1 held=11592 lost=0 intact=1
+QA repeated=60 failures=0 lost=0 intact=1
+QA attempt notes target=0 free=256164 max=114676
+QA elements=20 notes=8 links=8
+QA file=notes target=0 frag=0 free=256164 max=114676 request=2048 calls=4 ok=1 held=10372 same=1 intact=1
+QA attempt words target=0 free=256164 max=114676
+QA elements=18 notes=0 links=0
+QA file=words target=0 frag=0 free=256164 max=114676 request=2048 calls=2 ok=1 held=5880 same=1 intact=1
+QA attempt text target=0 free=256164 max=114676
+QA elements=20 notes=0 links=0
+QA file=text target=0 frag=0 free=256164 max=114676 request=2048 calls=2 ok=1 held=6072 same=1 intact=1
+QA attempt text target=512 free=42676 max=1012
+QA elements=20 notes=0 links=0
+QA file=text target=512 frag=1 free=42676 max=1012 request=2 calls=626 ok=1 held=6096 same=1 intact=1
+QA attempt notes target=5100 free=47208 max=5108
+[WARN  machine] Firmware abort on hart0
+  #14 0x420018be in _ZNSt6vectorI8PageLinkSaIS0_EE17_M_default_appendEj () at new_allocator.h:151
+  #19 0x42001bc8 in _ZN4Page11deserializeER7HalFile () at stl_vector.h:1016

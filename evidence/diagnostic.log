@@ -1,0 +1,49 @@
+QA start page=40 text=120 line=12 free=251336
+QA write lines=20 links=0 bytes=3526 hash=7a408cc0 first=1950 calls=2 ok=1
+QA short limit=0 accepted=0
+QA short limit=550 accepted=0
+QA short limit=3525 accepted=0
+QA fragmented_write max=1012 first=2 same=1
+QA read lines=20 links=0 target=0 frag=0 free=250916 max=114676 request=2048 calls=2 ok=1 held=6076 lost=0 intact=1
+QA read lines=20 links=0 target=512 frag=1 free=42100 max=1012 request=2 calls=623 ok=1 held=6124 lost=0 intact=1
+QA repeated=60 failures=0 lost=-5240 intact=1
+QA write lines=23 links=1 bytes=8470 hash=127d540c first=1950 calls=5 ok=1
+QA short limit=0 accepted=0
+QA short limit=550 accepted=0
+QA short limit=8469 accepted=0
+QA fragmented_write max=1012 first=2 same=1
+QA read lines=23 links=1 target=0 frag=0 free=256156 max=114676 request=2048 calls=5 ok=1 held=11616 lost=0 intact=1
+QA repeated=60 failures=0 lost=0 intact=1
+QA attempt notes target=0 free=256156 max=114676
+QA elements=20 notes=8 links=8
+QA file=notes target=0 frag=0 free=256156 max=114676 request=2048 calls=4 ok=1 held=10356 same=1 intact=1
+QA attempt words target=0 free=256156 max=114676
+QA elements=18 notes=0 links=0
+QA file=words target=0 frag=0 free=256156 max=114676 request=2048 calls=2 ok=1 held=5880 same=1 intact=1
+QA attempt text target=0 free=256156 max=114676
+QA elements=20 notes=0 links=0
+QA file=text target=0 frag=0 free=256156 max=114676 request=2048 calls=2 ok=1 held=6072 same=1 intact=1
+QA attempt text target=512 free=43092 max=1012
+QA elements=20 notes=0 links=0
+QA file=text target=512 frag=1 free=43092 max=1012 request=2 calls=626 ok=1 held=6104 same=1 intact=1
+QA attempt text target=7750 free=8252 max=7924
+QA reader capacity=0 free=8168 max=7924
+QA link count=0 need=0 free=2144 max=1972
+QA elements=20 notes=0 links=0
+QA file=text target=7750 frag=0 free=8252 max=7924 request=2 calls=626 ok=1 held=6080 same=1 intact=1
+QA attempt notes target=5100 free=47360 max=5108
+QA reader capacity=0 free=47280 max=5108
+QA link count=8 need=2112 free=39140 max=2676
+QA elements=20 notes=8 links=8
+QA file=notes target=5100 frag=1 free=47360 max=5108 request=2 calls=663 ok=1 held=10380 same=1 intact=1
+QA attempt notes target=5100 free=47360 max=5108
+QA reader capacity=0 free=47280 max=5108
+QA link count=8 need=2112 free=39140 max=2676
+QA elements=20 notes=8 links=8
+QA file=notes target=5100 frag=1 free=47360 max=5108 request=2 calls=663 ok=1 held=10380 same=1 intact=1
+QA attempt notes target=5100 free=47360 max=5108
+QA reader capacity=2048 free=45120 max=2932
+QA link count=8 need=2112 free=36940 max=1012
+[WARN  machine] Firmware abort on hart0
+  #16 0x420018be in _ZNSt6vectorI8PageLinkSaIS0_EE17_M_default_appendEj () at new_allocator.h:151
+  #21 0x42001c4a in _ZN4Page11deserializeER7HalFile () at stl_vector.h:1016

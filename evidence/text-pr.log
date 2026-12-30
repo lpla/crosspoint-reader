@@ -1,0 +1,42 @@
+QA start page=40 text=120 line=12 free=251352
+QA write lines=20 links=0 bytes=3526 hash=7a408cc0 first=1950 calls=2 ok=1
+QA short limit=0 accepted=0
+QA short limit=550 accepted=0
+QA short limit=3525 accepted=0
+QA fragmented_write max=1012 first=2 same=1
+QA read lines=20 links=0 target=0 frag=0 free=250924 max=114676 request=2048 calls=2 ok=1 held=6076 lost=0 intact=1
+QA read lines=20 links=0 target=512 frag=1 free=42068 max=1012 request=2 calls=623 ok=1 held=6116 lost=0 intact=1
+QA repeated=60 failures=0 lost=-5240 intact=1
+QA write lines=23 links=1 bytes=8470 hash=127d540c first=1950 calls=5 ok=1
+QA short limit=0 accepted=0
+QA short limit=550 accepted=0
+QA short limit=8469 accepted=0
+QA fragmented_write max=1012 first=2 same=1
+QA read lines=23 links=1 target=0 frag=0 free=256164 max=114676 request=2048 calls=5 ok=1 held=11592 lost=0 intact=1
+QA repeated=60 failures=0 lost=0 intact=1
+QA attempt notes target=0 free=256164 max=114676
+QA file=notes target=0 frag=0 free=256164 max=114676 request=2048 calls=4 ok=1 held=10372 same=1 intact=1
+QA attempt words target=0 free=256164 max=114676
+QA file=words target=0 frag=0 free=256164 max=114676 request=2048 calls=2 ok=1 held=5880 same=1 intact=1
+QA attempt text target=0 free=256164 max=114676
+QA file=text target=0 frag=0 free=256164 max=114676 request=2048 calls=2 ok=1 held=6072 same=1 intact=1
+QA attempt text target=512 free=42676 max=1012
+QA file=text target=512 frag=1 free=42676 max=1012 request=2 calls=626 ok=1 held=6096 same=1 intact=1
+QA attempt text target=9500 free=10092 max=9716
+QA file=text target=9500 frag=0 free=10092 max=9716 request=2048 calls=2 ok=1 held=6084 same=1 intact=1
+QA attempt text target=9250 free=10092 max=9716
+QA file=text target=9250 frag=0 free=10092 max=9716 request=2048 calls=2 ok=1 held=6084 same=1 intact=1
+QA attempt text target=9000 free=9544 max=9204
+QA file=text target=9000 frag=0 free=9544 max=9204 request=2048 calls=2 ok=1 held=6096 same=1 intact=1
+QA attempt text target=8750 free=9544 max=9204
+QA file=text target=8750 frag=0 free=9544 max=9204 request=2048 calls=2 ok=1 held=6096 same=1 intact=1
+QA attempt text target=8500 free=9080 max=8692
+QA file=text target=8500 frag=0 free=9080 max=8692 request=2048 calls=2 ok=1 held=6092 same=1 intact=1
+QA attempt text target=8250 free=9080 max=8692
+QA file=text target=8250 frag=0 free=9080 max=8692 request=2048 calls=2 ok=1 held=6092 same=1 intact=1
+QA attempt text target=8000 free=8532 max=8180
+QA file=text target=8000 frag=0 free=8532 max=8180 request=2048 calls=2 ok=1 held=6084 same=1 intact=1
+QA attempt text target=7750 free=8244 max=7924
+[WARN  machine] Firmware abort on hart0
+  #16 0x42003120 in _ZN9TextBlock11deserializeERN13serialization18BufferedFileReaderE () at TextBlock.cpp:641
+  #31 0x42001a50 in _ZN4Page11deserializeER7HalFile () at Page.cpp:408
